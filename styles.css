@@ -43,3 +43,17 @@
 
 /* Keep gallery thumbnails in their intended aspect ratio at every screen width. */
 .ceremony-thumb img{height:auto;min-height:0;max-height:none;aspect-ratio:3/2;object-fit:cover}.ceremony-main>a{position:relative;display:block;flex:none}.ceremony-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.study-figure a{position:relative;display:block;aspect-ratio:16/9}.study-figure img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-fit:contain}
+
+/* Accessibility and compact mobile profile */
+:root{--accent:#934b2a}
+main:focus{outline:none}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+nav a[aria-current=true]{color:var(--navy2);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.award-honors .award-item h3{font-size:1.42rem;margin:0 0 12px;color:var(--navy)}
+.citation{margin-top:14px;color:var(--navy)}
+.citation summary{cursor:pointer;font-size:.9rem;font-weight:600}
+.citation pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);border:1px solid var(--line);padding:12px;font-size:.8rem;line-height:1.5;color:var(--ink)}
+.citation-note{font-size:.9rem;color:var(--muted)}
+.profile-copy .profile-education{font-size:.88rem}
+@media(min-width:721px){.hero-layout>.hero-copy{grid-column:1;grid-row:1}.hero-layout>.profile-card{grid-column:2;grid-row:1}}
+@media(max-width:720px){.hero-layout{gap:24px}.hero .wrap{padding-block:28px 38px}.hero-layout>.profile-card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;max-width:none;width:100%;align-items:start;justify-self:stretch}.profile-card .profile-photo{width:96px;height:120px;aspect-ratio:4/5;object-fit:cover}.profile-copy{padding:0;min-width:0}.profile-copy h2{font-size:1.35rem}.profile-copy p{font-size:.86rem;margin-bottom:6px}.profile-copy .meta{font-size:.68rem}.profile-copy .profile-education{font-size:.8rem}.profile-links{gap:4px 10px}.hero h1{margin-top:12px}.research-thread{margin-top:20px}}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drought-johndoe.github.io/sitemap.xml
