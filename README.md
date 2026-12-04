@@ -12,11 +12,11 @@ Then open `http://localhost:8000`.
 
 ## Deploy on GitHub Pages
 
-1. Create a repository named `Drought-JohnDoe.github.io` under the `Drought-JohnDoe` account.
+1. Use a repository named `pooniahemant.github.io` under the `pooniahemant` account.
 2. Copy all files in this folder to the repository root.
 3. Push to the `main` branch.
 4. In **Settings → Pages**, choose **Deploy from a branch**, `main`, `/ (root)` if Pages is not already enabled automatically.
-5. The site will be available at `https://drought-johndoe.github.io/`.
+5. The site will be available at `https://pooniahemant.github.io/`.
 
 ## Main files
 
