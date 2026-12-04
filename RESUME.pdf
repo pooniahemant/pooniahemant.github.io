@@ -1,0 +1,238 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5084 >>
+stream
+0.12 0.20 0.21 rg
+BT /F2 16 Tf 39 799 Td (HEMANT POONIA) Tj ET
+BT /F1 9.2 Tf 39 781 Td (M.Tech, Civil Engineering | Indian Institute of Technology Gandhinagar) Tj ET
+BT /F1 9.2 Tf 39 768.5 Td (@ hemant.p@iitgn.ac.in  | Hemant Poonia  +91 7976986289) Tj ET
+BT /F1 9.2 Tf 39 756 Td () Tj ET
+BT /F2 10.5 Tf 39 743.5 Td (EDUCATION) Tj ET
+BT /F1 9.2 Tf 39 731 Td (Qualification  Specialization  Institute  Year  CPI/%) Tj ET
+BT /F1 9.2 Tf 39 718.5 Td (M.Tech  Civil Engineering  IIT Gandhinagar  2023 - 2025  10.00) Tj ET
+BT /F1 9.2 Tf 39 706 Td (B.Tech  Civil Engineering  IIT Gandhinagar  2019 - 2023  8.00) Tj ET
+BT /F1 9.2 Tf 39 693.5 Td (Class XII, AISSCE  The Rajasthan School,Kotputli  2017 - 2018  95.4) Tj ET
+BT /F1 9.2 Tf 39 681 Td (Class X, AISSE  The Rajasthan School,Kotputli  2015 - 2016  10.0) Tj ET
+BT /F1 9.2 Tf 39 668.5 Td () Tj ET
+BT /F2 10.5 Tf 39 656 Td (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F1 9.2 Tf 39 643.5 Td () Tj ET
+BT /F1 9.2 Tf 39 631 Td (AI Research Scientist  IIT Gandhinagar  Dec 2025 - Present) Tj ET
+BT /F1 9.2 Tf 39 618.5 Td (- Develop machine learning-based flood emulators and differentiable hydrological models for efficient) Tj ET
+BT /F1 9.2 Tf 39 606 Td (  flood simulation.) Tj ET
+BT /F1 9.2 Tf 39 593.5 Td (- Contribute to urban flood modelling and analysis, including research focused on Gurugram.) Tj ET
+BT /F1 9.2 Tf 39 581 Td (- Apply machine learning, hydrological modelling, and computational methods to understand and predict) Tj ET
+BT /F1 9.2 Tf 39 568.5 Td (  complex) Tj ET
+BT /F1 9.2 Tf 39 556 Td (  environmental processes.) Tj ET
+BT /F1 9.2 Tf 39 543.5 Td () Tj ET
+BT /F2 10.5 Tf 39 531 Td (INTERNSHIPS & PROJECTS) Tj ET
+BT /F1 9.2 Tf 39 518.5 Td () Tj ET
+BT /F1 9.2 Tf 39 506 Td (Regional Responses to Oceanic Variability Constrain Global Drought Synchrony \(Nature) Tj ET
+BT /F1 9.2 Tf 39 493.5 Td (communication earth & Environment\)) Tj ET
+BT /F1 9.2 Tf 39 481 Td (Project | Prof. Udit Bhatia | IIT-GN  August '23 - July'25) Tj ET
+BT /F1 9.2 Tf 39 468.5 Td (- Applied Event Synchronization \(ES\) and complex network approach to study temporal synchronization of) Tj ET
+BT /F1 9.2 Tf 39 456 Td (  drought onsets,) Tj ET
+BT /F1 9.2 Tf 39 443.5 Td (using degree centrality, clustering coefficient, and average link length to quantify the network) Tj ET
+BT /F1 9.2 Tf 39 431 Td (  properties of synchronized) Tj ET
+BT /F1 9.2 Tf 39 418.5 Td (  drought events.) Tj ET
+BT /F1 9.2 Tf 39 406 Td (- Integrated Maximum Covariance Analysis \(MCA\) to identify leading coupled patterns of variability) Tj ET
+BT /F1 9.2 Tf 39 393.5 Td (  between sea surface) Tj ET
+BT /F1 9.2 Tf 39 381 Td (temperatures \(SST\) and drought index \(sc-PDSI\), highlighting key climate drivers of drought variability.) Tj ET
+BT /F1 9.2 Tf 39 368.5 Td (- Employed copula-based models to assess joint dependencies between drought conditions and crop yield) Tj ET
+BT /F1 9.2 Tf 39 356 Td (  failure, estimating) Tj ET
+BT /F1 9.2 Tf 39 343.5 Td (  conditional probabilities of crop failures under moderate drought scenarios.) Tj ET
+BT /F1 9.2 Tf 39 331 Td () Tj ET
+BT /F1 9.2 Tf 39 318.5 Td (Internal Climate Variability Reshapes Global Extreme-Rainfall Synchronization Networks \(Under) Tj ET
+BT /F1 9.2 Tf 39 306 Td (Review\)) Tj ET
+BT /F1 9.2 Tf 39 293.5 Td (Project | Prof. Udit Bhatia | IIT-GN  Jan '25 - Present) Tj ET
+BT /F1 9.2 Tf 39 281 Td (- Constructed Event Synchronization networks across 100 CESM2-LENS initial-condition realizations and) Tj ET
+BT /F1 9.2 Tf 39 268.5 Td (  ERA5 to quantify) Tj ET
+BT /F1 9.2 Tf 39 256 Td (  how internal climate variability reshapes the spatial organization of synchronized extreme rainfall.) Tj ET
+BT /F1 9.2 Tf 39 243.5 Td (- Showed that broad network properties, including connectivity and geographical scaling, remain) Tj ET
+BT /F1 9.2 Tf 39 231 Td (  comparatively constrained) Tj ET
+BT /F1 9.2 Tf 39 218.5 Td (across realizations, while regional link composition and directional source-sink organization are) Tj ET
+BT /F1 9.2 Tf 39 206 Td (  substantially more sensitive) Tj ET
+BT /F1 9.2 Tf 39 193.5 Td (  to internal variability.) Tj ET
+BT /F1 9.2 Tf 39 181 Td () Tj ET
+BT /F1 9.2 Tf 39 168.5 Td (High-Resolution Paddy Rice Mapping in Cloud-Prone Regions Using Machine Learning and Remote) Tj ET
+BT /F1 9.2 Tf 39 156 Td (Sensing) Tj ET
+BT /F1 9.2 Tf 39 143.5 Td (Project | Prof. Vimal Mishra | IIT-GN  January '24 - July'24) Tj ET
+BT /F1 9.2 Tf 39 131 Td (- Developed a high-resolution \(10 m\) paddy rice map for the Boro and Aman cropping seasons in West Bengal) Tj ET
+BT /F1 9.2 Tf 39 118.5 Td (  using Google) Tj ET
+BT /F1 9.2 Tf 39 106 Td (  Earth Engine \(GEE\) and Sentinel-1 SAR imagery.) Tj ET
+BT /F1 9.2 Tf 39 93.5 Td (- Employed a variety of machine learning methods, including Random Forest, Naive Bayes, and Long) Tj ET
+BT /F1 9.2 Tf 39 81 Td (  Short-Term Memory) Tj ET
+BT /F1 9.2 Tf 39 68.5 Td (  \(LSTM\) models, for accurate rice field classification, achieving high performance metrics.) Tj ET
+BT /F1 8 Tf 39 25 Td (Hemant Poonia | Curriculum vitae) Tj ET
+BT /F1 8 Tf 520 25 Td (1 / 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5396 >>
+stream
+0.12 0.20 0.21 rg
+BT /F1 9.2 Tf 39 799 Td (- Learned advanced remote sensing techniques using Google Earth Engine \(GEE\) for tasks like flood) Tj ET
+BT /F1 9.2 Tf 39 786.5 Td (  mapping, stubble) Tj ET
+BT /F1 9.2 Tf 39 774 Td (  burning detection, fire event monitoring, and high-resolution rice mapping.) Tj ET
+BT /F1 9.2 Tf 39 761.5 Td () Tj ET
+BT /F1 9.2 Tf 39 749 Td (Hydrological Analysis of Feasibility of Mahanadi-Godavari Interlinking) Tj ET
+BT /F1 9.2 Tf 39 736.5 Td (Project | Prof. Vimal Mishra | IIT-GN  July '23 - Dec'23) Tj ET
+BT /F1 9.2 Tf 39 724 Td (- Set up and calibrated a SWAT hydrodynamic model for the Mahanadi and Godavari basins, simulating daily) Tj ET
+BT /F1 9.2 Tf 39 711.5 Td (  stream flow and) Tj ET
+BT /F1 9.2 Tf 39 699 Td (  performing extensive validation studies as part of an advanced hydrology course.) Tj ET
+BT /F1 9.2 Tf 39 686.5 Td (- Learned and applied flood inundation tools like HEC-RAS for flood risk analysis, contributing to the) Tj ET
+BT /F1 9.2 Tf 39 674 Td (  feasibility assessment) Tj ET
+BT /F1 9.2 Tf 39 661.5 Td (  of interlinking these river basins.) Tj ET
+BT /F1 9.2 Tf 39 649 Td () Tj ET
+BT /F1 9.2 Tf 39 636.5 Td (Measuring the Topological Robustness of Road Network: A Percolation Approach) Tj ET
+BT /F1 9.2 Tf 39 624 Td (Project | Prof. Udit Bhatia | IIT-GN  January '23 - May'23) Tj ET
+BT /F1 9.2 Tf 39 611.5 Td (- Develop a framework that can effectively measure network robustness under different stress levels.) Tj ET
+BT /F1 9.2 Tf 39 599 Td (- Measuring different robustness indexes and comparing the theoretical threshold of percolation) Tj ET
+BT /F1 9.2 Tf 39 586.5 Td (  calculated using) Tj ET
+BT /F1 9.2 Tf 39 574 Td (  probability-generating functions with empirical threshold and explaining the discrepancy between them.) Tj ET
+BT /F1 9.2 Tf 39 561.5 Td () Tj ET
+BT /F1 9.2 Tf 39 549 Td (Extreme value Analysis of hydrological extremes And PRO NEVA) Tj ET
+BT /F1 9.2 Tf 39 536.5 Td (Project | Prof. Udit Bhatia | IIT-GN  August '22 - December 22') Tj ET
+BT /F1 9.2 Tf 39 524 Td (- Dealing with extreme precipitation analysis, developing a probabilistic model using Generalised extreme) Tj ET
+BT /F1 9.2 Tf 39 511.5 Td (  value theory for) Tj ET
+BT /F1 9.2 Tf 39 499 Td (  calculating different return levels in python using libraries such as pandas, Numpy and gen extreme.) Tj ET
+BT /F1 9.2 Tf 39 486.5 Td (- Developing Depth-Duration-Frequency curves,performing Mann-Kendall test for trend analysis, performing) Tj ET
+BT /F1 9.2 Tf 39 474 Td (  KS test to) Tj ET
+BT /F1 9.2 Tf 39 461.5 Td (  check goodness of fit of the data.) Tj ET
+BT /F1 9.2 Tf 39 449 Td (- Studying the mathematical background of process informed non stationary extreme value analysis and) Tj ET
+BT /F1 9.2 Tf 39 436.5 Td (  further reviewing) Tj ET
+BT /F1 9.2 Tf 39 424 Td (  Bayesian approach for parameter estimation.) Tj ET
+BT /F1 9.2 Tf 39 411.5 Td () Tj ET
+BT /F1 9.2 Tf 39 399 Td (Desiccation cracking of compacted black soil) Tj ET
+BT /F1 9.2 Tf 39 386.5 Td (Internship | Prof. Ajanta Sachan | Summer research Internship Program IIT-GN  May '22 - July '22) Tj ET
+BT /F1 9.2 Tf 39 374 Td (- Analysed Desiccation cracking of Nagpur expansive soil compacted at different relative densities using) Tj ET
+BT /F1 9.2 Tf 39 361.5 Td (  Digital image) Tj ET
+BT /F1 9.2 Tf 39 349 Td (  analysis.) Tj ET
+BT /F1 9.2 Tf 39 336.5 Td (- Analysed and quantified cracks and swell-shrinkage behaviour by application of wetting drying cycles.) Tj ET
+BT /F1 9.2 Tf 39 324 Td () Tj ET
+BT /F1 9.2 Tf 39 311.5 Td (2D hydrodynamic flood model for the Periyar River Basin) Tj ET
+BT /F1 9.2 Tf 39 299 Td (Project | Prof. Udit Bhatia | IIT-GN  October '21 - November '21) Tj ET
+BT /F1 9.2 Tf 39 286.5 Td (- Learned flood simulation software's like HEC-HMS and HEC-RAS and implemented the modelling of the) Tj ET
+BT /F1 9.2 Tf 39 274 Td (  Periyar River basin) Tj ET
+BT /F1 9.2 Tf 39 261.5 Td (  of India which experienced a disastrous flood in 2018.) Tj ET
+BT /F1 9.2 Tf 39 249 Td () Tj ET
+BT /F2 10.5 Tf 39 236.5 Td (ACHIEVEMENTS) Tj ET
+BT /F1 9.2 Tf 39 224 Td () Tj ET
+BT /F1 9.2 Tf 39 211.5 Td (- Awarded the Director's Gold Medal for overall excellence in academics and leadership, IIT Gandhinagar.) Tj ET
+BT /F1 9.2 Tf 39 199 Td (- Received the Institute Gold Medal in Civil Engineering \(M.Tech\), IIT Gandhinagar.) Tj ET
+BT /F1 9.2 Tf 39 186.5 Td (- Awarded the Best Poster in the Postgraduate Research Showcase held at IIT Gandhinagar.) Tj ET
+BT /F1 9.2 Tf 39 174 Td (- Winner of the Synquisitive event organized by the Syndicate of Civil Engineering, IIT Gandhinagar.) Tj ET
+BT /F1 9.2 Tf 39 161.5 Td (- Recipient of the prestigious Ramanujan Scholarship based on consistent academic excellence.) Tj ET
+BT /F1 9.2 Tf 39 149 Td (- Received a Commendation for Outstanding Performance in Sports at IIT Gandhinagar.) Tj ET
+BT /F1 9.2 Tf 39 136.5 Td () Tj ET
+BT /F2 10.5 Tf 39 124 Td (PUBLICATIONS) Tj ET
+BT /F1 9.2 Tf 39 111.5 Td () Tj ET
+BT /F1 9.2 Tf 39 99 Td (- Poonia, H., Tantary, D., Mishra, V., Kumar, R., & Bhatia, U. Regional Responses to Oceanic Variability) Tj ET
+BT /F1 9.2 Tf 39 86.5 Td (  Constrain Global Drought) Tj ET
+BT /F1 9.2 Tf 39 74 Td (  Synchrony. \(Nature communication earth & Environment\) https://doi.org/10.1038/s43247-025-03111-5) Tj ET
+BT /F1 8 Tf 39 25 Td (Hemant Poonia | Curriculum vitae) Tj ET
+BT /F1 8 Tf 520 25 Td (2 / 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4423 >>
+stream
+0.12 0.20 0.21 rg
+BT /F1 9.2 Tf 39 799 Td (- Poonia, H., Upadhyay, D., Nikumbh, A. C., Murtugudde, R., & Bhatia, U. Internal Climate Variability) Tj ET
+BT /F1 9.2 Tf 39 786.5 Td (  Reshapes Global) Tj ET
+BT /F1 9.2 Tf 39 774 Td (  Extreme-Rainfall Synchronization Networks. \(Under Review\) https://doi.org/10.31223/X53X8P) Tj ET
+BT /F1 9.2 Tf 39 761.5 Td (- Poonia, H., Agarwal, B. K., and Sachan, A. \(2023\). Effect of Relative Compaction and Wetting-Drying) Tj ET
+BT /F1 9.2 Tf 39 749 Td (  Cycles on Desiccation) Tj ET
+BT /F1 9.2 Tf 39 736.5 Td (Cracking Behavior of Compacted Expansive Soil using Digital Image Analysis. Published in *9th) Tj ET
+BT /F1 9.2 Tf 39 724 Td (  International Congress on) Tj ET
+BT /F1 9.2 Tf 39 711.5 Td (  Environmental Geotechnics \(ICEG2023\)*, Chania, Greece. https://doi.org/10.53243/ICEG2023-144.) Tj ET
+BT /F1 9.2 Tf 39 699 Td () Tj ET
+BT /F2 10.5 Tf 39 686.5 Td (SKILLS) Tj ET
+BT /F1 9.2 Tf 39 674 Td () Tj ET
+BT /F1 9.2 Tf 39 661.5 Td (Languages: Python  R  MATLAB) Tj ET
+BT /F1 9.2 Tf 39 649 Td (Tools: ArcGIS  Modflow  QGIS  HEC-RAS  SWAT  LATEX  GeoStudio  ImageJ  SAP2000) Tj ET
+BT /F1 9.2 Tf 39 636.5 Td (Libraries: NetworkX  pyTorch  Tigramite) Tj ET
+BT /F1 9.2 Tf 39 624 Td () Tj ET
+BT /F2 10.5 Tf 39 611.5 Td (RELEVANT COURSES) Tj ET
+BT /F1 9.2 Tf 39 599 Td () Tj ET
+BT /F1 9.2 Tf 39 586.5 Td (- Completed Institute Courses:) Tj ET
+BT /F1 9.2 Tf 39 574 Td (  - Advanced Engineering Hydrology) Tj ET
+BT /F1 9.2 Tf 39 561.5 Td (  - Remote Sensing of Land and Water Resources) Tj ET
+BT /F1 9.2 Tf 39 549 Td (  - Networks and Complex Systems) Tj ET
+BT /F1 9.2 Tf 39 536.5 Td (  - Special Topics in Earth Sciences: Atmospheric Physics) Tj ET
+BT /F1 9.2 Tf 39 524 Td (  - Machine Learning) Tj ET
+BT /F1 9.2 Tf 39 511.5 Td () Tj ET
+BT /F2 10.5 Tf 39 499 Td (WORKSHOPS & TEACHING EXPERIENCE) Tj ET
+BT /F1 9.2 Tf 39 486.5 Td (- Attended and received certification for the One-week International Workshop on Thermodynamics of Earth) Tj ET
+BT /F1 9.2 Tf 39 474 Td (  System) Tj ET
+BT /F1 9.2 Tf 39 461.5 Td (Components and its application: Atmosphere, Hydrology, Ecology, Climate, and Society sponsored by Science) Tj ET
+BT /F1 9.2 Tf 39 449 Td (  Engineering) Tj ET
+BT /F1 9.2 Tf 39 436.5 Td (  Research Board \(SERB\), Government of India.) Tj ET
+BT /F1 9.2 Tf 39 424 Td (- Water Resource Engineering \(August'23 - December'23\)) Tj ET
+BT /F1 9.2 Tf 39 411.5 Td (  - Prepared and conducted lab sessions on GIS, hydrodynamic modeling, and Extreme Values Theory.) Tj ET
+BT /F1 9.2 Tf 39 399 Td (  - Assisted in developing assignments, exam papers, and mentoring undergraduate students in hydrology.) Tj ET
+BT /F1 9.2 Tf 39 386.5 Td (- Infrastructure System Planning and Management \(August'24- December'24 \)) Tj ET
+BT /F1 9.2 Tf 39 374 Td (- Mentored 16 PG students for the project and in topics such as decision-making, optimization, and) Tj ET
+BT /F1 9.2 Tf 39 361.5 Td (  probability theory.) Tj ET
+BT /F1 9.2 Tf 39 349 Td (  - Assisted in assignment Creation, checking, and project guidance.) Tj ET
+BT /F1 9.2 Tf 39 336.5 Td () Tj ET
+BT /F1 9.2 Tf 39 324 Td (- Time Series Analysis \(August'24- December'24\)) Tj ET
+BT /F1 9.2 Tf 39 311.5 Td (  - Conducted online tutorials for IITGN e-Master program students in R.) Tj ET
+BT /F1 9.2 Tf 39 299 Td () Tj ET
+BT /F2 10.5 Tf 39 286.5 Td (EXTRA-CURRICULAR ACTIVITIES & POSITIONS OF RESPONSIBILITY) Tj ET
+BT /F1 9.2 Tf 39 274 Td () Tj ET
+BT /F1 9.2 Tf 39 261.5 Td (Athletics) Tj ET
+BT /F2 10.5 Tf 39 249 Td (IIT-GN) Tj ET
+BT /F1 9.2 Tf 39 236.5 Td (- Inter IIT gold medalist in discus throw, First ever gold medal for IIT Gandhinagar in 57th Inter IIT) Tj ET
+BT /F1 9.2 Tf 39 224 Td (  sports meet) Tj ET
+BT /F1 9.2 Tf 39 211.5 Td (- Member of the Institute Athletic Team, Weightlifting participated in the 55th,56th and 57th Inter IIT) Tj ET
+BT /F1 9.2 Tf 39 199 Td (  Sports Meets in) Tj ET
+BT /F1 9.2 Tf 39 186.5 Td (  athletics in 2022,2023 and 2024.) Tj ET
+BT /F1 9.2 Tf 39 174 Td () Tj ET
+BT /F1 9.2 Tf 39 161.5 Td (Student Senator) Tj ET
+BT /F2 10.5 Tf 39 149 Td (IIT-GN) Tj ET
+BT /F1 9.2 Tf 39 136.5 Td (- Elected Member of Student Council at IIT-GN for two years in a row, played a crucial role of being a) Tj ET
+BT /F1 9.2 Tf 39 124 Td (  bridge between) Tj ET
+BT /F1 9.2 Tf 39 111.5 Td (  students and administration.) Tj ET
+BT /F1 8 Tf 39 25 Td (Hemant Poonia | Curriculum vitae) Tj ET
+BT /F1 8 Tf 520 25 Td (3 / 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000005543 00000 n 
+0000005679 00000 n 
+0000011126 00000 n 
+0000011263 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+15738
+%%EOF
