@@ -57,3 +57,13 @@ nav a[aria-current=true]{color:var(--navy2);text-decoration:underline;text-decor
 .profile-copy .profile-education{font-size:.88rem}
 @media(min-width:721px){.hero-layout>.hero-copy{grid-column:1;grid-row:1}.hero-layout>.profile-card{grid-column:2;grid-row:1}}
 @media(max-width:720px){.hero-layout{gap:24px}.hero .wrap{padding-block:28px 38px}.hero-layout>.profile-card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;max-width:none;width:100%;align-items:start;justify-self:stretch}.profile-card .profile-photo{width:96px;height:120px;aspect-ratio:4/5;object-fit:cover}.profile-copy{padding:0;min-width:0}.profile-copy h2{font-size:1.35rem}.profile-copy p{font-size:.86rem;margin-bottom:6px}.profile-copy .meta{font-size:.68rem}.profile-copy .profile-education{font-size:.8rem}.profile-links{gap:4px 10px}.hero h1{margin-top:12px}.research-thread{margin-top:20px}}
+
+/* Shared header: larger black typography; retain existing layout and background. */
+.site-header .brand{font-size:2rem;color:#000}
+.site-header .brand span{font-size:1rem;color:#000}
+.site-header nav a{font-size:1.125rem;color:#000}
+.site-header nav a:hover,.site-header nav a[aria-current=page],.site-header nav a[aria-current=true],.site-header nav a[href$=".pdf"]{color:#000}
+@media(max-width:720px){
+  .site-header .brand{font-size:1.875rem;white-space:normal}
+  .site-header nav a{font-size:1.0625rem}
+}
